@@ -1,0 +1,10 @@
+resource_type,capacity_mw,pct_of_total,category
+Coal,2663,11.5,Coal (fossil)
+Nuclear,3348,14.5,Nuclear (clean firm)
+Natural Gas,8350,36.2,Natural Gas (fossil)
+Pumped Storage,1808,7.8,Pumped Storage
+Oil,583,2.5,Oil (fossil)
+Renewable (solar/wind/hydro/biomass),2324,10.1,Renewable
+Battery Energy Storage,20,0.1,Battery Storage
+Renewable Purchases,1302,5.6,Renewable
+Other Purchases,2681,11.6,Other

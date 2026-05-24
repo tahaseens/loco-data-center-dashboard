@@ -1,0 +1,26 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.egg-info/
+dist/
+.pytest_cache/
+
+# Data: raw source files are not committed (too large; use docs/data-sources.md to reproduce)
+data/raw/
+data/foia/*.pdf
+
+# Node
+dashboard/node_modules/
+dashboard/build/
+dashboard/.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

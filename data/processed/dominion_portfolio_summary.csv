@@ -1,0 +1,4 @@
+portfolio,type,npv_total_billion,construction_capex_billion,co2_free_pct_2045_mtons,note
+Company Preferred Plan,Primary,148.7,91.8,39.9,Models 2024 EPA regulations; company-preferred
+Least Cost VCEA without EPA,Primary,142.1,80.1,49.2,EPA regulations repealed scenario
+Forced Retirements by 2045,Primary,170.6,270.4,7.3,Retires all carbon-emitting resources by 2045

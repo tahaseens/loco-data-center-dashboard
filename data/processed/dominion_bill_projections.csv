@@ -1,0 +1,14 @@
+customer_class,geography,methodology,year,projected_bill_usd,cagr_from_oct2025
+Residential,Virginia,Company,2019,122.66,
+Residential,Virginia,Company,2020,116.18,
+Residential,Virginia,Company,2025,159.57,
+Residential,Virginia,Company,2035,255.79,4.71
+Residential,Virginia,Company,2045,268.65,2.61
+Residential,Virginia,Directed,2019,122.66,
+Residential,Virginia,Directed,2020,116.18,
+Residential,Virginia,Directed,2025,159.57,
+Residential,Virginia,Directed,2035,308.77,6.65
+Residential,Virginia,Directed,2045,381.61,4.4
+Residential,North Carolina,Company,2024,127.73,
+Residential,North Carolina,Company,2035,208.54,4.6
+Residential,North Carolina,Company,2045,172.22,1.4

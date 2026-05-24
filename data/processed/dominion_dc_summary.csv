@@ -1,0 +1,7 @@
+metric,value,label,source
+firm_pipeline_mw,16913.0,Firm data center capacity (ESA+CLOA) as of July 2025,"Dominion 2025 IRP Update, Fig 2.1.15"
+eloa_pipeline_mw,30132.0,Data center capacity under study (ELOA) as of July 2025,"Dominion 2025 IRP Update, Fig 2.1.15"
+total_pipeline_mw,47045.0,Total data center pipeline (firm + ELOA) as of July 2025,"Dominion 2025 IRP Update, Fig 2.1.15"
+peak_demand_2025_mw,18303.0,"Dominion system peak demand forecast, 2025","Dominion 2025 IRP Update, Fig 2.1.9"
+peak_demand_2045_mw,28963.0,"Dominion system peak demand forecast, 2045","Dominion 2025 IRP Update, Fig 2.1.9"
+peak_growth_2025_2045_pct,58.2,Projected peak demand growth 2025–2045,"Dominion 2025 IRP Update, Fig 2.1.9"
